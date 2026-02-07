@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portifolio de nome de voces,desenvolver front-end">
+    <meta name="keywords" content="front-end, html5, css3, cisco, windows, Linux, bootstrap, photoshop, web..">
+    <title>GameCenter</title>
+    <link rel="icon" type="image/x-icon" href="img/contr.png">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <!-- CSS DA PASTA BOOkSTRAP-->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<!-- NAVBAR-->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+        <a class="navbar-brand" href="#">Panificadora Alfa</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Compra</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Galeria
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Fotos</a></li>
+                        <li><a class="dropdown-item" href="#">Videos</a></li>
+
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Carrosel-->
+<div class="container">
+
+    <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="gif/melt-melting.gif" class="d-block w-100" alt="...">
+            </div>
+        </div>
+
+
+    </div>
+</div>
+
+
+    <!-- escuro-->
+    <button id="darkModeBtn" class="btn btn-outline-secondary position-fixed bottom-0 end-0 m-4">
+        🌙
+    </button>
+    </footer>
+
+    <script src="bootstrap/popper.min.js"></script>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <!-- escuro-->
+    <script>
+        const btn = document.getElementById("darkModeBtn");
+        const html = document.documentElement;
+
+        // estado inicial
+        if (html.getAttribute("data-bs-theme") === "dark") {
+            btn.innerHTML = "☀️";
+        } else {
+            btn.innerHTML = "🌙";
+        }
+
+        btn.addEventListener("click", () => {
+            const theme = html.getAttribute("data-bs-theme");
+
+            if (theme === "dark") {
+                html.setAttribute("data-bs-theme", "light");
+                btn.innerHTML = "🌙";
+            } else {
+                html.setAttribute("data-bs-theme", "dark");
+                btn.innerHTML = "☀️";
+            }
+        });
+    </script>
+    </body>
+
+
+</html>

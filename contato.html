@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portifolio de nome de voces,desenvolver front-end">
+    <meta name="keywords" content="front-end, html5, css3, cisco, windows, Linux, bootstrap, photoshop, web..">
+    <title>GameCenter</title>
+    <link rel="icon" type="image/x-icon" href="img/contr.png">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <!-- CSS DA PASTA BOOkSTRAP-->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+
+</head>
+
+<body>
+    <header class="container">
+        <nav class="navbar navbar-expand-lg lg-light ">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">GameCenter</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">Noticias</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contato.html">Contato</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Voltar</a>
+                        </li>
+                    </ul>
+                    
+                    <form class="d-flex" role="Procurar">
+                        <input class="form-control me-2" type="search" placeholder="Procurar" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Procurar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <!-- FORMULARIO-->
+        <!-- pegar o formulado no bookstrap  e colocar "formulario" -->
+        <div class="container my-4">
+            <form class="row g-3 border rounded-3 bg-light shadow-sm my-3 pb-3">
+                <div class="col-md-6">
+                    <label for="inputEmail4" class="form-label" aria-placeholder="Seu nome"
+                        aria-label="Digitar seu nome">Nome</label>
+                    <input type="email" class="form-control" id="Digite seu nome">
+                </div>
+                <div class="col-md-6">
+                    <label for="inputPassword4" class="form-label">Sobrenome</label>
+                    <input type="text" class="form-control" id="inputPassword4">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Assunto</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">Entre em contato conosco</div>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleFormControlTextarea1" class="form-label">Texto</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                </div>
+
+                
+                <div class="col-12 d-flex justify-content-center gap-3">
+                    <button type="submit" class="btn btn-primary"
+                        aria-label="Enviar mensagem do formulario de contato">Enviar</button>
+                    <button type="submit" class="btn btn-primary"
+                        aria-label="Limpar formulario de contato">Limpar</button>
+                </div>
+            </form>
+        </div>
+        <!-- RODAPÉ-->
+    <footer class="container  py-2">
+        <div class="row d-flex align-items-center">
+            <div class="col-md-6">
+                <p class="fs-3 mb-0">GameCenter</p>
+                <p>&copy;2026. Richard </p>
+            </div>
+            <div class="col-md-6">
+                <div class="d-flex justify-content-center align-items-center gap-3">
+                    <a href="https://github.com/">
+                        <img src="img/yt.png" alt="Perfil do Youtube">
+                    </a>
+                    <a href="https://Linkedin.com/">
+                        <img src="img/inst.png" alt="Perfil do Instagram">
+                    </a>
+                    <a href="https://instagram.com/">
+                        <img src="img/xx.png" alt="Perfil do X">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- escuro-->
+        <script>
+            const btn = document.getElementById("darkModeBtn");
+            const html = document.documentElement;
+
+            // estado inicial
+            if (html.getAttribute("data-bs-theme") === "dark") {
+                btn.innerHTML = "☀️";
+            } else {
+                btn.innerHTML = "🌙";
+            }
+
+            btn.addEventListener("click", () => {
+                const theme = html.getAttribute("data-bs-theme");
+
+                if (theme === "dark") {
+                    html.setAttribute("data-bs-theme", "light");
+                    btn.innerHTML = "🌙";
+                } else {
+                    html.setAttribute("data-bs-theme", "dark");
+                    btn.innerHTML = "☀️";
+                }
+            });
+        </script>
+</body>
+
+
+</html>

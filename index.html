@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portifolio de nome de voces,desenvolver front-end">
     <meta name="keywords" content="front-end, html5, css3, cisco, windows, Linux, bootstrap, photoshop, web..">
-    <title>GameCenter</title>
+    <title>Panificadora Alfa</title>
     <link rel="icon" type="image/x-icon" href="img/contr.png">
     <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
     <!-- CSS DA PASTA BOOTSTRAP-->
@@ -15,7 +15,7 @@
 <!-- NAVBAR-->
 <nav class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container">
-        <a class="navbar-brand" href="#">Panificadora Alfa</a>
+        <a class="navbar-brand" href="index.html">Panificadora Alfa</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
             aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -26,7 +26,7 @@
                     <a class="nav-link active" aria-current="page" href="#">Inicio</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="compra.html">Compra</a>
+                    <a class="nav-link" href="compra.html">Pões</a>
                 </li>
 
                 <li class="nav-item dropdown">
@@ -37,8 +37,11 @@
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="doces.html">Doces</a></li>
                         <li><a class="dropdown-item" href="videos.html">Videos</a></li>
-
+                        <li><a class="dropdown-item" href="avaliacao.html">Avaliaçoes</a></li>
                     </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="like.html">LIKE</a>
                 </li>
             </ul>
         </div>
@@ -50,13 +53,13 @@
     <div id="carouselExample" class="carousel slide">
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img src="img/poes1.png" class="d-block w-100" alt="...">
+                <img src="img/poes.png" class="d-block w-100" alt="...">
             </div>
             <div class="carousel-item">
                 <img src="img/poes2.png" class="d-block w-100" alt="...">
             </div>
             <div class="carousel-item">
-                <img src="img/poes.png" class="d-block w-100" alt="...">
+                <img src="img/poes1.png" class="d-block w-100" alt="...">
             </div>
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
@@ -72,83 +75,87 @@
 <!-- CARD-->
 <div class="py-4 container">
     <div class="row">
-        <div class="col-sm-6 mb-3 mb-sm-0">
+        <div class=" h-100 col-sm-6 mb-3 mb-sm-0">
             <div class="card">
-                <div class="card-body">
-                    <h5 class="card-title text-center">Rocambole</h5>
+                <div class="text-center">
+                    <h5 class="text-center">Rocambole</h5>
                     <img src="img/rocambole.png" class="card-img-top" alt="...">
-                    <p class="card-text">O Rocambole é de da água na boca.</p>
+                    <p class="text">O Rocambole é de da água na boca.</p>
                     <a href="#" class="btn btn-primary">Confira</a>
-                    
+                    <div class="container py-1"></div>
+
+
                 </div>
             </div>
         </div>
         <div class="col-sm-6">
             <div class="card">
-                <div class="card-body">
-                    <h5 class="card-title text-center">Bomba</h5>
+                <div class="text-center">
+                    <h5 class="text-center">Bomba</h5>
                     <img src="img/bomba-png.jpg" class="card-img-top" alt="...">
-                    <p class="card-text">E a bomba então nem se fala.</p>
+                    <p class="text">E a bomba então nem se fala.</p>
                     <a href="#" class="btn btn-primary">Confira</a>
+                    <div class="container py-1"></div>
                 </div>
             </div>
         </div>
     </div>
 </div>
-    <!-- RODAPÉ-->
-    <footer class="container  py-2">
-        <div class="row d-flex align-items-center">
-            <div class="col-md-6">
-                <p class="fs-3 mb-0">GameCenter</p>
-                <p>&copy;2026. Richard </p>
-            </div>
-            <div class="col-md-6">
-                <div class="d-flex justify-content-center align-items-center gap-3">
-                    <a href="https://github.com/">
-                        <img src="img/yt.png" alt="Perfil do Youtube">
-                    </a>
-                    <a href="https://Linkedin.com/">
-                        <img src="img/inst.png" alt="Perfil do Instagram">
-                    </a>
-                    <a href="https://instagram.com/">
-                        <img src="img/xx.png" alt="Perfil do X">
-                    </a>
-                </div>
+
+<!-- RODAPÉ-->
+<footer class="container  py-2">
+    <div class="row d-flex align-items-center">
+        <div class="col-md-6">
+            <p class="fs-3 mb-0">Panificadora Alfa</p>
+            <p>&copy;2026. Richard </p>
+        </div>
+        <div class="col-md-6">
+            <div class="d-flex justify-content-center align-items-center gap-3">
+                <a href="https://github.com/">
+                    <img src="img/yt.png" alt="Perfil do Youtube">
+                </a>
+                <a href="https://Linkedin.com/">
+                    <img src="img/inst.png" alt="Perfil do Instagram">
+                </a>
+                <a href="https://instagram.com/">
+                    <img src="img/xx.png" alt="Perfil do X">
+                </a>
             </div>
         </div>
-        <!-- escuro-->
-        <button id="darkModeBtn" class="btn btn-outline-secondary position-fixed bottom-0 end-0 m-4">
-            🌙
-        </button>
-    </footer>
-
-    <script src="bootstrap/popper.min.js"></script>
-    <script src="bootstrap/js/bootstrap.min.js"></script>
+    </div>
     <!-- escuro-->
-    <script>
-        const btn = document.getElementById("darkModeBtn");
-        const html = document.documentElement;
+    <button id="darkModeBtn" class="btn btn-outline-secondary position-fixed bottom-0 end-0 m-4">
+        🌙
+    </button>
+</footer>
 
-        // estado inicial
-        if (html.getAttribute("data-bs-theme") === "dark") {
-            btn.innerHTML = "☀️";
-        } else {
+<script src="bootstrap/popper.min.js"></script>
+<script src="bootstrap/js/bootstrap.min.js"></script>
+<!-- escuro-->
+<script>
+    const btn = document.getElementById("darkModeBtn");
+    const html = document.documentElement;
+
+    // estado inicial
+    if (html.getAttribute("data-bs-theme") === "dark") {
+        btn.innerHTML = "☀️";
+    } else {
+        btn.innerHTML = "🌙";
+    }
+
+    btn.addEventListener("click", () => {
+        const theme = html.getAttribute("data-bs-theme");
+
+        if (theme === "dark") {
+            html.setAttribute("data-bs-theme", "light");
             btn.innerHTML = "🌙";
+        } else {
+            html.setAttribute("data-bs-theme", "dark");
+            btn.innerHTML = "☀️";
         }
-
-        btn.addEventListener("click", () => {
-            const theme = html.getAttribute("data-bs-theme");
-
-            if (theme === "dark") {
-                html.setAttribute("data-bs-theme", "light");
-                btn.innerHTML = "🌙";
-            } else {
-                html.setAttribute("data-bs-theme", "dark");
-                btn.innerHTML = "☀️";
-            }
-        });
-    </script>
-    </body>
+    });
+</script>
+</body>
 
 
 </html>
